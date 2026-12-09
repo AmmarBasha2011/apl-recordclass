@@ -1,20 +1,20 @@
 {
-  "name": "recordclass",
-  "package": "recordclass",
-  "version": "1.0.0",
-  "title": "مكتبة recordclass — مكتبة recordclass للغة APL للغة APL",
-  "description": "مكتبة recordclass للغة APL. كلمات عربية للغة APL تلف حزمة recordclass.",
-  "entry": "recordclass_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "recordclass"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "recordclass"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-recordclass"
+ "name": "recordclass",
+ "package": "recordclass",
+ "version": "1.0.0",
+ "title": "مكتبة recordclass للغة APL",
+ "description": "مكتبة recordclass للغة APL. كلمات عربية للغة APL تلف حزمة recordclass.",
+ "entry": "recordclass_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "recordclass"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "recordclass"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-recordclass"
 }
